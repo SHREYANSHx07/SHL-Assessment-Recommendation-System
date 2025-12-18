@@ -1,0 +1,488 @@
+[
+  {
+    "id": "automata-fix-new",
+    "name": "Automata Fix New",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/automata-fix-new/",
+    "description": "Mock description for Automata Fix New",
+    "test_type": null,
+    "category": "TrainSetMock",
+    "source": "train-set-mock"
+  },
+  {
+    "id": "core-java-entry-level-new",
+    "name": "Core Java Entry Level New",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/core-java-entry-level-new/",
+    "description": "Mock description for Core Java Entry Level New",
+    "test_type": null,
+    "category": "TrainSetMock",
+    "source": "train-set-mock"
+  },
+  {
+    "id": "java-8-new",
+    "name": "Java 8 New",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/java-8-new/",
+    "description": "Mock description for Java 8 New",
+    "test_type": null,
+    "category": "TrainSetMock",
+    "source": "train-set-mock"
+  },
+  {
+    "id": "core-java-advanced-level-new",
+    "name": "Core Java Advanced Level New",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/core-java-advanced-level-new/",
+    "description": "Mock description for Core Java Advanced Level New",
+    "test_type": null,
+    "category": "TrainSetMock",
+    "source": "train-set-mock"
+  },
+  {
+    "id": "interpersonal-communications",
+    "name": "Interpersonal Communications",
+    "url": "https://www.shl.com/products/product-catalog/view/interpersonal-communications/",
+    "description": "Mock description for Interpersonal Communications",
+    "test_type": null,
+    "category": "TrainSetMock",
+    "source": "train-set-mock"
+  },
+  {
+    "id": "entry-level-sales-7-1",
+    "name": "Entry Level Sales 7 1",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/entry-level-sales-7-1/",
+    "description": "Mock description for Entry Level Sales 7 1",
+    "test_type": null,
+    "category": "TrainSetMock",
+    "source": "train-set-mock"
+  },
+  {
+    "id": "entry-level-sales-sift-out-7-1",
+    "name": "Entry Level Sales Sift Out 7 1",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/entry-level-sales-sift-out-7-1/",
+    "description": "Mock description for Entry Level Sales Sift Out 7 1",
+    "test_type": null,
+    "category": "TrainSetMock",
+    "source": "train-set-mock"
+  },
+  {
+    "id": "entry-level-sales-solution",
+    "name": "Entry Level Sales Solution",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/entry-level-sales-solution/",
+    "description": "Mock description for Entry Level Sales Solution",
+    "test_type": null,
+    "category": "TrainSetMock",
+    "source": "train-set-mock"
+  },
+  {
+    "id": "sales-representative-solution",
+    "name": "Sales Representative Solution",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/sales-representative-solution/",
+    "description": "Mock description for Sales Representative Solution",
+    "test_type": null,
+    "category": "TrainSetMock",
+    "source": "train-set-mock"
+  },
+  {
+    "id": "business-communication-adaptive",
+    "name": "Business Communication Adaptive",
+    "url": "https://www.shl.com/products/product-catalog/view/business-communication-adaptive/",
+    "description": "Mock description for Business Communication Adaptive",
+    "test_type": null,
+    "category": "TrainSetMock",
+    "source": "train-set-mock"
+  },
+  {
+    "id": "technical-sales-associate-solution",
+    "name": "Technical Sales Associate Solution",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/technical-sales-associate-solution/",
+    "description": "Mock description for Technical Sales Associate Solution",
+    "test_type": null,
+    "category": "TrainSetMock",
+    "source": "train-set-mock"
+  },
+  {
+    "id": "svar-spoken-english-indian-accent-new",
+    "name": "Svar Spoken English Indian Accent New",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/svar-spoken-english-indian-accent-new/",
+    "description": "Mock description for Svar Spoken English Indian Accent New",
+    "test_type": null,
+    "category": "TrainSetMock",
+    "source": "train-set-mock"
+  },
+  {
+    "id": "english-comprehension-new",
+    "name": "English Comprehension New",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/english-comprehension-new/",
+    "description": "Mock description for English Comprehension New",
+    "test_type": null,
+    "category": "TrainSetMock",
+    "source": "train-set-mock"
+  },
+  {
+    "id": "enterprise-leadership-report",
+    "name": "Enterprise Leadership Report",
+    "url": "https://www.shl.com/products/product-catalog/view/enterprise-leadership-report/",
+    "description": "Mock description for Enterprise Leadership Report",
+    "test_type": null,
+    "category": "TrainSetMock",
+    "source": "train-set-mock"
+  },
+  {
+    "id": "occupational-personality-questionnaire-opq32r",
+    "name": "Occupational Personality Questionnaire Opq32R",
+    "url": "https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/",
+    "description": "Mock description for Occupational Personality Questionnaire Opq32R",
+    "test_type": null,
+    "category": "TrainSetMock",
+    "source": "train-set-mock"
+  },
+  {
+    "id": "opq-leadership-report",
+    "name": "Opq Leadership Report",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/opq-leadership-report/",
+    "description": "Mock description for Opq Leadership Report",
+    "test_type": null,
+    "category": "TrainSetMock",
+    "source": "train-set-mock"
+  },
+  {
+    "id": "opq-team-types-and-leadership-styles-report",
+    "name": "Opq Team Types And Leadership Styles Report",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/opq-team-types-and-leadership-styles-report",
+    "description": "Mock description for Opq Team Types And Leadership Styles Report",
+    "test_type": null,
+    "category": "TrainSetMock",
+    "source": "train-set-mock"
+  },
+  {
+    "id": "enterprise-leadership-report-2-0",
+    "name": "Enterprise Leadership Report 2 0",
+    "url": "https://www.shl.com/products/product-catalog/view/enterprise-leadership-report-2-0/",
+    "description": "Mock description for Enterprise Leadership Report 2 0",
+    "test_type": null,
+    "category": "TrainSetMock",
+    "source": "train-set-mock"
+  },
+  {
+    "id": "global-skills-assessment",
+    "name": "Global Skills Assessment",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/global-skills-assessment/",
+    "description": "Mock description for Global Skills Assessment",
+    "test_type": null,
+    "category": "TrainSetMock",
+    "source": "train-set-mock"
+  },
+  {
+    "id": "verify-verbal-ability-next-generation",
+    "name": "Verify Verbal Ability Next Generation",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/verify-verbal-ability-next-generation/",
+    "description": "Mock description for Verify Verbal Ability Next Generation",
+    "test_type": null,
+    "category": "TrainSetMock",
+    "source": "train-set-mock"
+  },
+  {
+    "id": "shl-verify-interactive-inductive-reasoning",
+    "name": "Shl Verify Interactive Inductive Reasoning",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/shl-verify-interactive-inductive-reasoning/",
+    "description": "Mock description for Shl Verify Interactive Inductive Reasoning",
+    "test_type": null,
+    "category": "TrainSetMock",
+    "source": "train-set-mock"
+  },
+  {
+    "id": "marketing-new",
+    "name": "Marketing New",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/marketing-new/",
+    "description": "Mock description for Marketing New",
+    "test_type": null,
+    "category": "TrainSetMock",
+    "source": "train-set-mock"
+  },
+  {
+    "id": "english-comprehension-new",
+    "name": "English Comprehension New",
+    "url": "https://www.shl.com/products/product-catalog/view/english-comprehension-new/",
+    "description": "Mock description for English Comprehension New",
+    "test_type": null,
+    "category": "TrainSetMock",
+    "source": "train-set-mock"
+  },
+  {
+    "id": "drupal-new",
+    "name": "Drupal New",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/drupal-new/",
+    "description": "Mock description for Drupal New",
+    "test_type": null,
+    "category": "TrainSetMock",
+    "source": "train-set-mock"
+  },
+  {
+    "id": "written-english-v1",
+    "name": "Written English V1",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/written-english-v1/",
+    "description": "Mock description for Written English V1",
+    "test_type": null,
+    "category": "TrainSetMock",
+    "source": "train-set-mock"
+  },
+  {
+    "id": "occupational-personality-questionnaire-opq32r",
+    "name": "Occupational Personality Questionnaire Opq32R",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/occupational-personality-questionnaire-opq32r/",
+    "description": "Mock description for Occupational Personality Questionnaire Opq32R",
+    "test_type": null,
+    "category": "TrainSetMock",
+    "source": "train-set-mock"
+  },
+  {
+    "id": "search-engine-optimization-new",
+    "name": "Search Engine Optimization New",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/search-engine-optimization-new/",
+    "description": "Mock description for Search Engine Optimization New",
+    "test_type": null,
+    "category": "TrainSetMock",
+    "source": "train-set-mock"
+  },
+  {
+    "id": "automata-selenium",
+    "name": "Automata Selenium",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/automata-selenium/",
+    "description": "Mock description for Automata Selenium",
+    "test_type": null,
+    "category": "TrainSetMock",
+    "source": "train-set-mock"
+  },
+  {
+    "id": "professional-7-1-solution",
+    "name": "Professional 7 1 Solution",
+    "url": "https://www.shl.com/products/product-catalog/view/professional-7-1-solution/",
+    "description": "Mock description for Professional 7 1 Solution",
+    "test_type": null,
+    "category": "TrainSetMock",
+    "source": "train-set-mock"
+  },
+  {
+    "id": "javascript-new",
+    "name": "Javascript New",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/javascript-new/",
+    "description": "Mock description for Javascript New",
+    "test_type": null,
+    "category": "TrainSetMock",
+    "source": "train-set-mock"
+  },
+  {
+    "id": "htmlcss-new",
+    "name": "Htmlcss New",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/htmlcss-new/",
+    "description": "Mock description for Htmlcss New",
+    "test_type": null,
+    "category": "TrainSetMock",
+    "source": "train-set-mock"
+  },
+  {
+    "id": "css3-new",
+    "name": "Css3 New",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/css3-new/",
+    "description": "Mock description for Css3 New",
+    "test_type": null,
+    "category": "TrainSetMock",
+    "source": "train-set-mock"
+  },
+  {
+    "id": "selenium-new",
+    "name": "Selenium New",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/selenium-new/",
+    "description": "Mock description for Selenium New",
+    "test_type": null,
+    "category": "TrainSetMock",
+    "source": "train-set-mock"
+  },
+  {
+    "id": "sql-server-new",
+    "name": "Sql Server New",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/sql-server-new/",
+    "description": "Mock description for Sql Server New",
+    "test_type": null,
+    "category": "TrainSetMock",
+    "source": "train-set-mock"
+  },
+  {
+    "id": "automata-sql-new",
+    "name": "Automata Sql New",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/automata-sql-new/",
+    "description": "Mock description for Automata Sql New",
+    "test_type": null,
+    "category": "TrainSetMock",
+    "source": "train-set-mock"
+  },
+  {
+    "id": "manual-testing-new",
+    "name": "Manual Testing New",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/manual-testing-new/",
+    "description": "Mock description for Manual Testing New",
+    "test_type": null,
+    "category": "TrainSetMock",
+    "source": "train-set-mock"
+  },
+  {
+    "id": "administrative-professional-short-form",
+    "name": "Administrative Professional Short Form",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/administrative-professional-short-form/",
+    "description": "Mock description for Administrative Professional Short Form",
+    "test_type": null,
+    "category": "TrainSetMock",
+    "source": "train-set-mock"
+  },
+  {
+    "id": "verify-numerical-ability",
+    "name": "Verify Numerical Ability",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/verify-numerical-ability/",
+    "description": "Mock description for Verify Numerical Ability",
+    "test_type": null,
+    "category": "TrainSetMock",
+    "source": "train-set-mock"
+  },
+  {
+    "id": "financial-professional-short-form",
+    "name": "Financial Professional Short Form",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/financial-professional-short-form/",
+    "description": "Mock description for Financial Professional Short Form",
+    "test_type": null,
+    "category": "TrainSetMock",
+    "source": "train-set-mock"
+  },
+  {
+    "id": "bank-administrative-assistant-short-form",
+    "name": "Bank Administrative Assistant Short Form",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/bank-administrative-assistant-short-form/",
+    "description": "Mock description for Bank Administrative Assistant Short Form",
+    "test_type": null,
+    "category": "TrainSetMock",
+    "source": "train-set-mock"
+  },
+  {
+    "id": "general-entry-level-data-entry-7-0-solution",
+    "name": "General Entry Level Data Entry 7 0 Solution",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/general-entry-level-data-entry-7-0-solution/",
+    "description": "Mock description for General Entry Level Data Entry 7 0 Solution",
+    "test_type": null,
+    "category": "TrainSetMock",
+    "source": "train-set-mock"
+  },
+  {
+    "id": "basic-computer-literacy-windows-10-new",
+    "name": "Basic Computer Literacy Windows 10 New",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/basic-computer-literacy-windows-10-new/",
+    "description": "Mock description for Basic Computer Literacy Windows 10 New",
+    "test_type": null,
+    "category": "TrainSetMock",
+    "source": "train-set-mock"
+  },
+  {
+    "id": "manager-8-0-jfa-4310",
+    "name": "Manager 8 0 Jfa 4310",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/manager-8-0-jfa-4310/",
+    "description": "Mock description for Manager 8 0 Jfa 4310",
+    "test_type": null,
+    "category": "TrainSetMock",
+    "source": "train-set-mock"
+  },
+  {
+    "id": "microsoft-excel-365-essentials-new",
+    "name": "Microsoft Excel 365 Essentials New",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/microsoft-excel-365-essentials-new/",
+    "description": "Mock description for Microsoft Excel 365 Essentials New",
+    "test_type": null,
+    "category": "TrainSetMock",
+    "source": "train-set-mock"
+  },
+  {
+    "id": "digital-advertising-new",
+    "name": "Digital Advertising New",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/digital-advertising-new/",
+    "description": "Mock description for Digital Advertising New",
+    "test_type": null,
+    "category": "TrainSetMock",
+    "source": "train-set-mock"
+  },
+  {
+    "id": "writex-email-writing-sales-new",
+    "name": "Writex Email Writing Sales New",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/writex-email-writing-sales-new/",
+    "description": "Mock description for Writex Email Writing Sales New",
+    "test_type": null,
+    "category": "TrainSetMock",
+    "source": "train-set-mock"
+  },
+  {
+    "id": "shl-verify-interactive-numerical-calculation",
+    "name": "Shl Verify Interactive Numerical Calculation",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/shl-verify-interactive-numerical-calculation/",
+    "description": "Mock description for Shl Verify Interactive Numerical Calculation",
+    "test_type": null,
+    "category": "TrainSetMock",
+    "source": "train-set-mock"
+  },
+  {
+    "id": "professional-7-1-solution",
+    "name": "Professional 7 1 Solution",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/professional-7-1-solution/",
+    "description": "Mock description for Professional 7 1 Solution",
+    "test_type": null,
+    "category": "TrainSetMock",
+    "source": "train-set-mock"
+  },
+  {
+    "id": "sql-server-analysis-services-%28ssas%29-%28new%29",
+    "name": "Sql Server Analysis Services %28Ssas%29 %28New%29",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/sql-server-analysis-services-%28ssas%29-%28new%29/",
+    "description": "Mock description for Sql Server Analysis Services %28Ssas%29 %28New%29",
+    "test_type": null,
+    "category": "TrainSetMock",
+    "source": "train-set-mock"
+  },
+  {
+    "id": "python-new",
+    "name": "Python New",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/python-new/",
+    "description": "Mock description for Python New",
+    "test_type": null,
+    "category": "TrainSetMock",
+    "source": "train-set-mock"
+  },
+  {
+    "id": "tableau-new",
+    "name": "Tableau New",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/tableau-new/",
+    "description": "Mock description for Tableau New",
+    "test_type": null,
+    "category": "TrainSetMock",
+    "source": "train-set-mock"
+  },
+  {
+    "id": "microsoft-excel-365-new",
+    "name": "Microsoft Excel 365 New",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/microsoft-excel-365-new/",
+    "description": "Mock description for Microsoft Excel 365 New",
+    "test_type": null,
+    "category": "TrainSetMock",
+    "source": "train-set-mock"
+  },
+  {
+    "id": "professional-7-0-solution-3958",
+    "name": "Professional 7 0 Solution 3958",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/professional-7-0-solution-3958/",
+    "description": "Mock description for Professional 7 0 Solution 3958",
+    "test_type": null,
+    "category": "TrainSetMock",
+    "source": "train-set-mock"
+  },
+  {
+    "id": "data-warehousing-concepts",
+    "name": "Data Warehousing Concepts",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/data-warehousing-concepts/",
+    "description": "Mock description for Data Warehousing Concepts",
+    "test_type": null,
+    "category": "TrainSetMock",
+    "source": "train-set-mock"
+  }
+]

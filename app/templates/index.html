@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>SHL Assessment Recommendation System</title>
+    <link rel="stylesheet" href="/static/style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    <div class="app-container">
+      <header>
+        <h2>SHL Assessment Recommendation System</h2>
+        <p class="subtitle">
+          Enter a natural language query or job description to get recommended individual test solutions.
+        </p>
+      </header>
+
+      <section class="query-section">
+        <form id="query-form">
+          <label for="query-input">Query / Job Description</label>
+          <textarea
+            id="query-input"
+            name="query"
+            rows="6"
+            placeholder="E.g. I am hiring for Java developers who can also collaborate effectively with my business teams."
+            required
+          ></textarea>
+
+          <div class="form-row">
+            <div class="form-field">
+              <label for="top-k">Number of recommendations (1–10)</label>
+              <input
+                id="top-k"
+                name="top_k"
+                type="number"
+                min="1"
+                max="10"
+                value="{{ default_top_k }}"
+              />
+            </div>
+
+            <button type="submit" class="primary-button">
+              Get recommendations
+            </button>
+          </div>
+        </form>
+      </section>
+
+      <section class="results-section">
+        <h3>Results</h3>
+        <div id="status" class="status"></div>
+        <table id="results-table">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Assessment Name</th>
+              <th>URL</th>
+              <th>Score</th>
+              <th>Test Type</th>
+              <th>Category</th>
+            </tr>
+          </thead>
+          <tbody id="results-body"></tbody>
+        </table>
+      </section>
+    </div>
+
+    <script>
+      const form = document.getElementById("query-form");
+      const resultsBody = document.getElementById("results-body");
+      const statusEl = document.getElementById("status");
+
+      form.addEventListener("submit", async (event) => {
+        event.preventDefault();
+        const query = document.getElementById("query-input").value.trim();
+        const topKValue = document.getElementById("top-k").value;
+        const top_k = Number.parseInt(topKValue || "10", 10);
+
+        if (!query) {
+          statusEl.textContent = "Please enter a query or job description.";
+          statusEl.className = "status status-error";
+          return;
+        }
+
+        statusEl.textContent = "Fetching recommendations...";
+        statusEl.className = "status status-loading";
+        resultsBody.innerHTML = "";
+
+        try {
+          const response = await fetch("/recommend", {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+            },
+            body: JSON.stringify({ query, top_k }),
+          });
+
+          if (!response.ok) {
+            const errorBody = await response.json().catch(() => ({}));
+            const message =
+              (errorBody && errorBody.detail) || "Request failed with status " + response.status;
+            throw new Error(message);
+          }
+
+          const data = await response.json();
+
+          if (!data.results || data.results.length === 0) {
+            statusEl.textContent = "No recommendations found. Try refining your query.";
+            statusEl.className = "status status-empty";
+            return;
+          }
+
+          statusEl.textContent = `Showing ${data.results.length} recommendation(s) for your query.`;
+          statusEl.className = "status status-success";
+
+          resultsBody.innerHTML = "";
+          data.results.forEach((item, index) => {
+            const tr = document.createElement("tr");
+
+            const score = typeof item.score === "number" ? item.score : 0;
+            const assessment = item.assessment || {};
+
+            tr.innerHTML = `
+              <td>${index + 1}</td>
+              <td>${assessment.name || ""}</td>
+              <td>
+                ${
+                  assessment.url
+                    ? `<a href="${assessment.url}" target="_blank" rel="noopener noreferrer">${assessment.url}</a>`
+                    : ""
+                }
+              </td>
+              <td>${score.toFixed(3)}</td>
+              <td>${assessment.test_type || ""}</td>
+              <td>${assessment.category || ""}</td>
+            `;
+
+            resultsBody.appendChild(tr);
+          });
+        } catch (error) {
+          console.error(error);
+          statusEl.textContent = "Error: " + (error.message || "Unknown error");
+          statusEl.className = "status status-error";
+        }
+      });
+    </script>
+  </body>
+</html>
+
+
